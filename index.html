@@ -3,11 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A! Marius Nazare</title>
+<title>Marius Nazare | Consultanta comerciala independenta</title>
 <meta name="description" content="Consultanta comerciala independenta: analiza contractelor, intrarea pe piata, ambalaje si furnizori.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts.css">
 <style>
 :root{--paper:#f5f2ea;--ink:#16161a;--soft:#5d5b56;--line:#d8d2c4;--acc:#8a6a2f;--deep:#3b141c;--gold:#c9a45c;--serif:Fraunces,Georgia,serif;--sans:Inter,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
@@ -201,7 +199,7 @@ dd strong{font:500 19px var(--serif)}
 <dl>
 <div><dt class="ro">Contracte</dt><dt class="en">Contracts</dt><dd><strong class="ro">Citesc contractul prin P&amp;L.</strong><strong class="en">P&amp;L literate.</strong> <span class="ro">Cu ochi pentru clauzele care leaga mai mult decat par la semnare.</span><span class="en">With an eye for the clauses that bind harder than they look at signing.</span></dd></div>
 <div><dt>Brand</dt><dd><strong class="ro">Vanzari pe toate canalele.</strong><strong class="en">Sales across every channel.</strong> <span class="ro">Key accounts, teren, marketing, en gros.</span><span class="en">Key accounts, field, marketing, wholesale.</span></dd></div>
-<div><dt class="ro">Furnizor</dt><dt class="en">Supplier</dt><dd><strong class="ro">Vanzari B2B.</strong><strong class="en">B2B sales.</strong> <span class="ro">Negocieri de volum, contracte multianuale.</span><span class="en">Volume negotiations, multi year contracts.</span></dd></div>
+<div><dt class="ro">Furnizor</dt><dt class="en">Supplier</dt><dd><strong class="ro">Vanzari B2B.</strong><strong class="en">B2B sales.</strong> <span class="ro">Negocieri de volum, contracte multianuale.</span><span class="en">Volume negotiations, multi-year contracts.</span></dd></div>
 </dl>
 </div>
 </div></section>
@@ -228,8 +226,8 @@ dd strong{font:500 19px var(--serif)}
 <section class="sec contact" id="contact"><div class="wrap">
 <p class="kick">Contact</p>
 <h2 class="ro">Pentru o discutie initiala</h2><h2 class="en">For an initial conversation</h2>
-<p class="sub ro">Programati direct o discutie de 30 de minute, gratuita si confidentiala, sau scrieti mi. Lucrez in principal in Bucuresti, cu disponibilitate pentru deplasari.</p>
-<p class="sub en">Book a free, confidential 30 minute call directly, or get in touch. Based mainly in Bucharest, available to travel.</p>
+<p class="sub ro">Programati direct o discutie de 30 de minute, gratuita si confidentiala, sau scrieti-mi. Lucrez in principal in Bucuresti, cu disponibilitate pentru deplasari.</p>
+<p class="sub en">Book a free, confidential 30-minute call directly, or get in touch. Based mainly in Bucharest, available to travel.</p>
 <div class="ways">
 <div><span class="ro">Programare</span><span class="en">Booking</span><a class="ro" href="https://calendar.app.google/QaYCi1R6G7pa6jZi8" target="_blank" rel="noopener">Alegeti un interval</a><a class="en" href="https://calendar.app.google/QaYCi1R6G7pa6jZi8" target="_blank" rel="noopener">Pick a time</a></div>
 <div><span>Email</span><a href="mailto:marius@theabrand.eu">marius@theabrand.eu</a></div>
@@ -241,18 +239,18 @@ dd strong{font:500 19px var(--serif)}
 <footer class="foot"><div class="wrap">
 <span>A! Marius Nazare</span>
 <span>Marius Nazare Consulting SRL &middot; CUI 42153239 &middot; J2020000093178<br><span class="ro">Sediu social:</span><span class="en">Registered office:</span> Bdul. Siderurgistilor 7, Galati</span>
-<span>&copy; 2026</span>
+<span><a href="confidentialitate.html"><span class="ro">Confidentialitate</span><span class="en">Privacy</span></a> &middot; &copy; 2026</span>
 </div></footer>
 
 <script>
 (function(){
 var root=document.documentElement;
 var bro=document.getElementById('l-ro'),ben=document.getElementById('l-en');
-function set(l){root.dataset.lang=l;root.lang=l;bro.setAttribute('aria-pressed',l==='ro');ben.setAttribute('aria-pressed',l==='en');try{localStorage.setItem('abrand-lang',l)}catch(e){}}
+function set(l,keep){root.dataset.lang=l;root.lang=l;document.title=l==='en'?'Marius Nazare | Independent commercial advisory':'Marius Nazare | Consultanta comerciala independenta';bro.setAttribute('aria-pressed',l==='ro');ben.setAttribute('aria-pressed',l==='en');if(keep){try{localStorage.setItem('abrand-lang',l)}catch(e){}}}
 var saved='ro';try{saved=localStorage.getItem('abrand-lang')||'ro'}catch(e){}
 set(saved);
-bro.addEventListener('click',function(){set('ro')});
-ben.addEventListener('click',function(){set('en')});
+bro.addEventListener('click',function(){set('ro',1)});
+ben.addEventListener('click',function(){set('en',1)});
 })();
 </script>
 </body>
