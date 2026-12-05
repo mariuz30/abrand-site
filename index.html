@@ -65,6 +65,13 @@ a{color:inherit}
 .nophoto .hero h1{max-width:18ch}
 .creds{display:flex;flex-wrap:wrap;gap:10px 40px;margin-top:clamp(48px,7vw,88px);padding-top:22px;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
 .creds strong{display:block;font:500 20px/1.2 var(--serif);color:var(--ink);margin-bottom:2px}
+.calc{border-top:1px solid var(--line)}
+.calc .line{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line);color:#2c2b28}
+.calc .line b{font:400 22px/1.2 var(--serif);color:var(--ink)}
+.calc .tot{font-weight:600;color:var(--ink)}
+.calc .tot b{font-weight:600;color:var(--acc)}
+.calcnote{margin-top:14px;font-size:14px;font-style:italic;color:var(--soft)}
+.price{margin-top:clamp(32px,4vw,48px);font:500 20px/1.4 var(--serif)}
 @media(max-width:820px){.hero .grid{grid-template-columns:minmax(0,1fr)}.photo{max-width:420px}}
 
 /* services */
@@ -137,8 +144,8 @@ dd strong{font:500 19px var(--serif)}
 <p class="kick en">Marius Nazare &middot; Independent commercial advisory</p>
 <h1 class="ro">Decizii comerciale, <em>analizate independent.</em></h1>
 <h1 class="en">Commercial decisions, <em>independently assessed.</em></h1>
-<p class="lead ro">Lucrez cu proprietari și directori de companii pe contracte comerciale, intrarea în retail și selecția furnizorilor. Ofer o evaluare independentă, bazată pe experiența din ambele părți ale negocierii.</p>
-<p class="lead en">I work with company owners and executives on commercial contracts, retail entry and supplier selection. I provide an independent assessment, based on experience from both sides of the negotiation.</p>
+<p class="lead ro">Vi s-a oferit un listing într-un lanț de retail sau un contract de volum cu un furnizor. După promoții, marja distribuitorului și volumul de ambalaj la care vă angajați, mai merită semnat? Primiți un răspuns independent în 3 zile lucrătoare, înainte de semnare.</p>
+<p class="lead en">You have been offered a listing with a retail chain or a volume contract with a supplier. Once promotions, distributor margin and the packaging volume you commit to are counted, is it still worth signing? You get an independent answer within 3 working days, before you sign.</p>
 <div class="cta">
 <a class="btn" href="https://calendar.app.google/QaYCi1R6G7pa6jZi8" target="_blank" rel="noopener"><span class="ro">Programează o discuție (30 min, gratuită)</span><span class="en">Book a call (30 min, free)</span></a>
 <a class="lnk" href="#ofer"><span class="ro">Servicii</span><span class="en">Services</span></a>
@@ -150,16 +157,16 @@ dd strong{font:500 19px var(--serif)}
 </div>
 <div class="creds">
 <div><strong>20+</strong><span class="ro">ani în comerț B2B</span><span class="en">years in B2B trade</span></div>
-<div><strong class="ro">Toate canalele</strong><strong class="en">Every channel</strong><span class="ro">retail modern, tradițional, distribuție</span><span class="en">modern trade, traditional, distribution</span></div>
-<div><strong>P&amp;L</strong><span class="ro">contracte citite prin cifre</span><span class="en">contracts read through the numbers</span></div>
+<div><strong class="ro">10+ mil. €</strong><strong class="en">€10M+</strong><span class="ro">valoarea unui contract tipic gestionat</span><span class="en">typical contract value managed</span></div>
+<div><strong class="ro">3 zile</strong><strong class="en">3 days</strong><span class="ro">lucrătoare până la recomandare</span><span class="en">working days to a recommendation</span></div>
 </div>
 </div></header>
 
 <section class="sec" id="ofer" style="padding-top:clamp(32px,5vw,64px)"><div class="wrap">
 <div class="head">
 <h2 class="ro">Servicii</h2><h2 class="en">Services</h2>
-<p class="ro">Trei domenii în care o evaluare externă reduce riscul unei decizii.</p>
-<p class="en">Three areas where an outside assessment reduces the risk of a decision.</p>
+<p class="ro">Aceeași întrebare, din trei unghiuri: cât rămâne în P&amp;L după semnare.</p>
+<p class="en">The same question from three angles: what is left in the P&amp;L after you sign.</p>
 </div>
 <div class="rows">
 <div class="row">
@@ -170,6 +177,8 @@ dd strong{font:500 19px var(--serif)}
 <p class="en">Review of commercial contracts and investment decisions before signing, through their P&amp;L impact and their risk clauses.</p>
 <p class="also ro">Pregătirea negocierii, analiza clauzelor, evaluarea riscurilor.</p>
 <p class="also en">Negotiation preparation, clause analysis, risk assessment.</p>
+<p class="also ro"><strong>Ce primiți:</strong> analiza scrisă a contractului, clauzele cu risc și efectul lor estimat în marjă, plus punctele de renegociat.</p>
+<p class="also en"><strong>What you get:</strong> a written review of the contract, the risk clauses and their estimated effect on margin, plus the points to renegotiate.</p>
 </div>
 </div>
 <div class="row">
@@ -180,6 +189,8 @@ dd strong{font:500 19px var(--serif)}
 <p class="en">Channel strategy for modern trade, traditional trade and distribution, based on experience on the brand side.</p>
 <p class="also ro">Condiții comerciale cu key accounts, selecția distribuitorilor, costul total până la raft.</p>
 <p class="also en">Trade terms with key accounts, distributor selection, total cost to shelf.</p>
+<p class="also ro"><strong>Ce primiți:</strong> costul total până la raft, pe canal, și condițiile comerciale pe care merită să le acceptați.</p>
+<p class="also en"><strong>What you get:</strong> the total cost to shelf by channel, and the trade terms worth accepting.</p>
 </div>
 </div>
 <div class="row">
@@ -190,10 +201,33 @@ dd strong{font:500 19px var(--serif)}
 <p class="en">Packaging and supplier selection, starting from how the price is built at the plant.</p>
 <p class="also ro">Contracte de volum, capacitate rezervată, riscuri de aprovizionare.</p>
 <p class="also en">Volume contracts, reserved capacity, supply risk.</p>
+<p class="also ro"><strong>Ce primiți:</strong> ofertele comparate pe costul real, nu pe prețul unitar, și riscurile angajamentelor de volum.</p>
+<p class="also en"><strong>What you get:</strong> offers compared on real cost, not unit price, and the risks of volume commitments.</p>
 </div>
 </div>
 </div>
 <div class="cta"><a class="btn" href="https://calendar.app.google/QaYCi1R6G7pa6jZi8" target="_blank" rel="noopener"><span class="ro">Programează o discuție (30 min, gratuită)</span><span class="en">Book a call (30 min, free)</span></a></div>
+</div></section>
+
+<section class="sec" id="exemplu" style="padding-top:0"><div class="wrap">
+<div class="head">
+<h2 class="ro">Exemplu de calcul</h2><h2 class="en">A worked example</h2>
+<p class="ro">Un listing, văzut din oferta inițială și după toate condițiile, la 100 de unități de preț de listă.</p>
+<p class="en">One listing, seen from the initial offer and after every term, on 100 units of list price.</p>
+</div>
+<div class="calc">
+<div class="line"><span class="ro">Preț de listă către lanț</span><span class="en">List price to the chain</span><b>100</b></div>
+<div class="line"><span class="ro">Cost de producție și ambalaj</span><span class="en">Production and packaging cost</span><b>−54</b></div>
+<div class="line tot"><span class="ro">Marja aparentă</span><span class="en">Apparent margin</span><b>46</b></div>
+<div class="line"><span class="ro">Rabat și discount de listare</span><span class="en">Rebate and listing discount</span><b>−12</b></div>
+<div class="line"><span class="ro">Contribuții la promoții</span><span class="en">Promotional contributions</span><b>−8</b></div>
+<div class="line"><span class="ro">Taxe de listare și marketing</span><span class="en">Listing and marketing fees</span><b>−4</b></div>
+<div class="line"><span class="ro">Marja distribuitorului</span><span class="en">Distributor margin</span><b>−10</b></div>
+<div class="line"><span class="ro">Logistică până la depozitul lanțului</span><span class="en">Logistics to the chain's warehouse</span><b>−5</b></div>
+<div class="line tot"><span class="ro">Marja reală</span><span class="en">Real margin</span><b>7</b></div>
+<div class="line tot"><span class="ro">Marja reală dacă volumul iese cu 30% sub estimare (taxe fixe și ambalaj comandat în plus)</span><span class="en">Real margin if volume comes in 30% below forecast (fixed fees and surplus packaging)</span><b>≈ 1</b></div>
+</div>
+<p class="calcnote ro">Cifre ilustrative, nu provin de la un client.</p><p class="calcnote en">Illustrative figures, not taken from a client.</p>
 </div></section>
 
 <section class="sec story" id="eu"><div class="wrap">
@@ -208,7 +242,7 @@ dd strong{font:500 19px var(--serif)}
 <p class="en">I read every contract through its P&amp;L impact and through the clauses that can bind the company harder than they look at signing.</p>
 </div>
 <dl>
-<div><dt class="ro">Contracte</dt><dt class="en">Contracts</dt><dd><strong class="ro">Citesc contractul prin P&amp;L.</strong><strong class="en">P&amp;L literate.</strong> <span class="ro">Cu ochi pentru clauzele care leagă mai mult decât par la semnare.</span><span class="en">With an eye for the clauses that bind harder than they look at signing.</span></dd></div>
+<div><dt class="ro">Confidențialitate</dt><dt class="en">Confidentiality</dt><dd><strong class="ro">NDA semnat.</strong><strong class="en">NDA signed.</strong> <span class="ro">Înainte de primirea oricărui document.</span><span class="en">Before any document is received.</span></dd></div>
 <div><dt>Brand</dt><dd><strong class="ro">Vânzări pe toate canalele.</strong><strong class="en">Sales across every channel.</strong> <span class="ro">Key accounts, teren, marketing, en gros.</span><span class="en">Key accounts, field, marketing, wholesale.</span></dd></div>
 <div><dt class="ro">Furnizor</dt><dt class="en">Supplier</dt><dd><strong class="ro">Vânzări B2B.</strong><strong class="en">B2B sales.</strong> <span class="ro">Negocieri de volum, contracte multianuale.</span><span class="en">Volume negotiations, multi-year contracts.</span></dd></div>
 </dl>
@@ -218,20 +252,21 @@ dd strong{font:500 19px var(--serif)}
 <section class="sec" id="cum"><div class="wrap">
 <div class="head">
 <h2 class="ro">Mod de lucru</h2><h2 class="en">Approach</h2>
-<p class="ro">Trei etape, cu un rezultat concret la final.</p>
-<p class="en">Three stages, with a concrete outcome.</p>
+<p class="ro">Trei etape, cu un rezultat concret în 3 zile lucrătoare.</p>
+<p class="en">Three stages, with a concrete outcome within 3 working days.</p>
 </div>
 <div class="steps">
 <div><div class="n">1</div><h3 class="ro">Discuția inițială</h3><h3 class="en">Initial conversation</h3>
 <p class="ro">Clarificăm decizia, contextul și constrângerile.</p>
 <p class="en">We clarify the decision, the context and the constraints.</p></div>
 <div><div class="n">2</div><h3 class="ro">Analiza</h3><h3 class="en">Analysis</h3>
-<p class="ro">Analizez cifrele, contractele și structura comercială și identific riscurile principale.</p>
-<p class="en">I review the numbers, the contracts and the commercial structure, and identify the main risks.</p></div>
+<p class="ro">După semnarea NDA, analizez cifrele, contractele și structura comercială și identific riscurile principale.</p>
+<p class="en">Once the NDA is signed, I review the numbers, the contracts and the commercial structure, and identify the main risks.</p></div>
 <div><div class="n">3</div><h3 class="ro">Recomandarea</h3><h3 class="en">Recommendation</h3>
-<p class="ro">Primiți o recomandare scrisă și argumentată. Decizia rămâne a dumneavoastră.</p>
-<p class="en">You receive a written, reasoned recommendation. The decision remains yours.</p></div>
+<p class="ro">Primiți recomandarea scrisă și argumentată în 3 zile lucrătoare de la primirea documentelor. Decizia rămâne a dumneavoastră.</p>
+<p class="en">You receive a written, reasoned recommendation within 3 working days of receiving the documents. The decision remains yours.</p></div>
 </div>
+<p class="price ro">Ofertă personalizată în funcție de complexitate, de la 1.000 €.</p><p class="price en">Tailored quote based on complexity, from €1,000.</p>
 </div></section>
 
 <section class="sec contact" id="contact"><div class="wrap">
